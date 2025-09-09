@@ -1,0 +1,43 @@
+body{
+    margin: 0;
+}
+.container{
+    background-color: rgb(99, 42, 152);
+    background-image: url("./bg-desktop.svg");
+}
+.header{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+}
+.logo{
+    display: flex;
+    align-items: center;
+    padding-left: 80px;
+}
+.Navigation{
+    display: flex;
+    gap: 34px;
+    align-items: center;
+    padding-left: 100px;
+    padding-right: 100px;
+}
+.heropage{
+    display: flex;
+    gap: 40px;
+    padding-left: 100px;
+    padding-right: 100px;
+    align-items: top;
+    h1{
+        font-size: 30px;
+
+    }
+}
+.socialmedia{
+    display: flex;
+    justify-content: right;
+    img{
+        width: 50px;
+    }
+    
+}
